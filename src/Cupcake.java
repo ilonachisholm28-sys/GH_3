@@ -19,5 +19,9 @@ public class Cupcake {
 public void changeTypeOfSprinkles(String newKindOfSprinkles){ //method that has parameters that changes the kind of sprinkles
   KindOfSprinkles = newKindOfSprinkles; //naming
 
+
+}
+public void changeNumberOfCupcakes(int newNumberOfCupcakes){
+        NumberOfCupcakes = newNumberOfCupcakes;
 }
 }

@@ -29,7 +29,7 @@ public class Factory {
         //cupcake1.KindOfSprinkles = "Chocolate";
         // System.out.println("The type of sprinkle is: " + cupcake1.KindOfSprinkles);
         // System.out.println();
-        //ALL THE STUFF // OUT IS WHAT I HAD BEFORE, BUT REALIZED I COULD JUST DO PRINT INFO TO CALL IT FROM MY CUPCAKE CLASS TO MAKE IT MORE EFFICIENT
+        //ALL THE STUFF // OUT IS WHAT I HAD BEFORE, BUT CHANGED/REALIZED I COULD JUST DO PRINT INFO TO CALL IT FROM MY CUPCAKE CLASS TO MAKE IT MORE EFFICIENT
         cupcake1.printInfo(); //calls method, which writes out my stuff using the parameters
 
 //STARTING SECOND ORDER OF CUPCAKES
@@ -40,7 +40,7 @@ public class Factory {
         //cupcake2.KindOfSprinkles = "Chocolate";
         // cupcake2.NumberOfCupcakes = cupcake1.NumberOfCupcakes * 2;
         // System.out.println(cupcake2.KindOfSprinkles);
-        //ALL THE STUFF // OUT IS WHAT I HAD BEFORE, BUT REALIZED I COULD JUST DO PRINT INFO TO CALL IT FROM MY CUPCAKE CLASS TO MAKE IT MORE EFFICIENT
+        //ALL THE STUFF // OUT IS WHAT I HAD BEFORE, BUT CHANGED/REALIZED I COULD JUST DO PRINT INFO TO CALL IT FROM MY CUPCAKE CLASS TO MAKE IT MORE EFFICIENT
 
         cupcake2.changeTypeOfSprinkles("rainbow");//calls the method with the parameters to have a new kind of sprinkles: Rainbow
         cupcake2.printInfo();//calls method, which writes out my stuff using the parameters
@@ -53,7 +53,8 @@ public class Factory {
         // System.out.println(cupcake3.KindOfSprinkles);
         //  cupcake3.NumberOfCupcakes = 10;
         //  System.out.println(cupcake3.NumberOfCupcakes);
-        //ALL THE STUFF // OUT IS WHAT I HAD BEFORE, BUT REALIZED I COULD JUST DO PRINT INFO TO CALL IT FROM MY CUPCAKE CLASS TO MAKE IT MORE EFFICIENT
+        //ALL THE STUFF // OUT IS WHAT I HAD BEFORE, BUT CHANGED/REALIZED I COULD JUST DO PRINT INFO TO CALL IT FROM MY CUPCAKE CLASS TO MAKE IT MORE EFFICIENT
+       cupcake3.changeNumberOfCupcakes(8);
         cupcake3.printInfo();//calls method, which writes out my stuff using the parameters
 
 
